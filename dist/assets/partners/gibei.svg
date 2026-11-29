@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" fill="none" role="img" aria-label="Placeholder Logo GIBEI FSH">
+  <rect x="1" y="1" width="238" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="20" y="18" width="44" height="44" rx="10" fill="#7A0000"/>
+  <path d="M48 28H34V34H30V46H34V52H50V40H40V44H46V48H36V32H48V28Z" fill="#FFFFFF"/>
+  <text x="76" y="37" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800" fill="#1E293B">GIBEI FSH</text>
+  <text x="76" y="54" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">UIN SYARIF HIDAYATULLAH</text>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "name": "gibei-fsh-website",
+  "version": "1.0.0",
+  "description": "Prototipe Landing Page Profil GIBEI Fakultas Syariah dan Hukum UIN Syarif Hidayatullah Jakarta dengan Excel Content Manager",
+  "private": true,
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "npm run sync-content && vite",
+    "create-workbook": "node scripts/create-workbook.mjs",
+    "sync-content": "node scripts/sync-content.mjs",
+    "build": "npm run sync-content && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "exceljs": "^4.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

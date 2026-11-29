@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" role="img" aria-label="Placeholder Foto Rapat dan Kegiatan Organisasi">
+  <rect width="640" height="420" rx="20" fill="#F8FAFC"/>
+  <path d="M0 84H640M0 168H640M0 252H640M0 336H640M128 0V420M256 0V420M384 0V420M512 0V420" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="64" y="64" width="512" height="292" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="240" cy="166" r="28" fill="#FEF2F2" stroke="#7A0000" stroke-width="2.5"/>
+  <circle cx="320" cy="154" r="32" fill="#FEF2F2" stroke="#7A0000" stroke-width="2.5"/>
+  <circle cx="400" cy="166" r="28" fill="#FEF2F2" stroke="#7A0000" stroke-width="2.5"/>
+  <path d="M196 236C196 212 216 196 240 196C264 196 284 212 284 236" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M268 242C268 214 291 194 320 194C349 194 372 214 372 242" stroke="#7A0000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M356 236C356 212 376 196 400 196C424 196 444 212 444 236" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="320" y="302" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="700" fill="#1E293B">Placeholder Dokumentasi: Rapat &amp; Kegiatan Organisasi</text>
+  <text x="320" y="326" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" fill="#64748B">Ganti aset di public/assets/gallery/ &amp; sheet GALLERY pada Excel</text>
+</svg>

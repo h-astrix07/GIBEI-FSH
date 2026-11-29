@@ -1,0 +1,710 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-29T15:06:17.098Z",
+    "source": "excel",
+    "warnings": []
+  },
+  "global": {
+    "siteName": "GIBEI FSH UIN Jakarta",
+    "shortName": "GIBEI FSH",
+    "institutionName": "Fakultas Syariah dan Hukum — UIN Syarif Hidayatullah Jakarta",
+    "tagline": "Ruang Edukasi & Literasi Pasar Modal Mahasiswa",
+    "prototypeNotice": "Prototipe UI/UX Tahap Awal — Konten masih bersifat generik/draft dan menunggu verifikasi resmi pengurus.",
+    "seoTitle": "GIBEI FSH UIN Jakarta — Galeri Investasi Bursa Efek Indonesia (Prototipe)",
+    "seoDescription": "Prototipe landing page Galeri Investasi Bursa Efek Indonesia (GIBEI) Fakultas Syariah dan Hukum UIN Syarif Hidayatullah Jakarta.",
+    "footerDescription": "Wadah edukasi, literasi, dan pengembangan wawasan pasar modal bagi mahasiswa Fakultas Syariah dan Hukum serta sivitas akademika UIN Syarif Hidayatullah Jakarta.",
+    "copyrightText": "© 2026 GIBEI FSH UIN Jakarta (Prototipe UI/UX). Konten dikelola melalui Excel.",
+    "navCtaLabel": "Hubungi Kami",
+    "status": "DRAFT"
+  },
+  "hero": {
+    "badgeText": "Prototipe Profil • Edukasi Pasar Modal Mahasiswa",
+    "headline": "Pasar Modal Bukan Hanya untuk Anak Ekonomi.",
+    "subheadline": "Kenali pasar modal, bangun wawasan finansial, dan temukan ruang untuk berkembang bersama GIBEI FSH UIN Jakarta.",
+    "primaryCtaLabel": "Jelajahi Program",
+    "primaryCtaTarget": "#programs",
+    "secondaryCtaLabel": "Kenali GIBEI",
+    "secondaryCtaTarget": "#about",
+    "recruitCtaLabel": "Minat Gabung / Tanya Pengurus",
+    "partnerCtaLabel": "Ajukan Kolaborasi",
+    "visualCaption": "Grafik dekoratif literasi pasar modal — bukan data harga saham riil.",
+    "status": "DRAFT"
+  },
+  "about": [
+    {
+      "key": "description",
+      "category": "overview",
+      "title": "Mengenal GIBEI FSH UIN Jakarta",
+      "content": "Galeri Investasi Bursa Efek Indonesia (GIBEI) Fakultas Syariah dan Hukum UIN Syarif Hidayatullah Jakarta merupakan ruang belajar dan organisasi kemahasiswaan yang berfokus pada pengenalan, literasi, serta kajian pasar modal yang terbuka bagi seluruh mahasiswa, termasuk mahasiswa non-ekonomi.",
+      "order": 1,
+      "status": "DRAFT",
+      "notes": "Deskripsi organisasi generik — silakan disesuaikan pengurus."
+    },
+    {
+      "key": "literacy_role",
+      "category": "literacy",
+      "title": "Peran dalam Literasi Pasar Modal",
+      "content": "Menjadi jembatan antara dunia akademik kampus dan ekosistem pasar modal melalui edukasi yang rasional, beretika, mudah dipahami pemula, serta kolaboratif bersama pembicara, mitra, dan komunitas mahasiswa.",
+      "order": 2,
+      "status": "DRAFT",
+      "notes": "Peran edukasi di lingkungan kampus."
+    },
+    {
+      "key": "vision",
+      "category": "vision",
+      "title": "Visi (Draft Generik)",
+      "content": "Mewujudkan generasi mahasiswa Fakultas Syariah dan Hukum UIN Jakarta yang melek literasi keuangan, kritis terhadap dinamika pasar modal, serta berintegritas dalam praktik ekonomi dan hukum modern.",
+      "order": 3,
+      "status": "DRAFT",
+      "notes": "Draft generik — jangan dianggap visi resmi UIN sebelum diverifikasi."
+    },
+    {
+      "key": "mission_1",
+      "category": "mission",
+      "title": "Edukasi Inklusif untuk Pemula",
+      "content": "Menyelenggarakan pelatihan pasar modal yang ramah bagi mahasiswa dari beragam latar belakang jurusan, khususnya non-ekonomi.",
+      "order": 4,
+      "status": "DRAFT",
+      "notes": "Poin misi 1 (draft)."
+    },
+    {
+      "key": "mission_2",
+      "category": "mission",
+      "title": "Kajian Etis & Perspektif Syariah",
+      "content": "Mendorong diskusi dan pemahaman pasar modal syariah yang selaras dengan nilai keilmuan di Fakultas Syariah dan Hukum.",
+      "order": 5,
+      "status": "DRAFT",
+      "notes": "Poin misi 2 (draft)."
+    },
+    {
+      "key": "mission_3",
+      "category": "mission",
+      "title": "Kolaborasi & Ekosistem Aktif",
+      "content": "Membangun jejaring kemitraan untuk seminar, kompetisi pasar modal, riset mahasiswa, dan kegiatan edukasi berkelanjutan.",
+      "order": 6,
+      "status": "DRAFT",
+      "notes": "Poin misi 3 (draft)."
+    },
+    {
+      "key": "value_1",
+      "category": "value",
+      "title": "Inklusif",
+      "content": "Terbuka untuk mahasiswa pemula maupun yang ingin memperdalam analisis.",
+      "order": 7,
+      "status": "DRAFT",
+      "notes": "Nilai organisasi 1."
+    },
+    {
+      "key": "value_2",
+      "category": "value",
+      "title": "Rasional & Terukur",
+      "content": "Mengutamakan literasi dan pemahaman risiko, bukan janji keuntungan instan.",
+      "order": 8,
+      "status": "DRAFT",
+      "notes": "Nilai organisasi 2."
+    },
+    {
+      "key": "value_3",
+      "category": "value",
+      "title": "Kolaboratif",
+      "content": "Siap bersinergi dengan organisasi kampus, akademisi, dan mitra eksternal.",
+      "order": 9,
+      "status": "DRAFT",
+      "notes": "Nilai organisasi 3."
+    }
+  ],
+  "highlights": [
+    {
+      "id": "hl-members",
+      "label": "Jumlah Anggota Aktif",
+      "value": "—",
+      "unitNote": "Data akan diperbarui",
+      "description": "Total anggota terdaftar GIBEI FSH pada periode berjalan.",
+      "order": 1,
+      "status": "DRAFT",
+      "notes": "Ganti \"—\" dengan angka resmi setelah data pengurus tersedia."
+    },
+    {
+      "id": "hl-events",
+      "label": "Kegiatan & Seminar",
+      "value": "—",
+      "unitNote": "Data akan diperbarui",
+      "description": "Jumlah agenda seminar, diskusi publik, dan workshop terlaksana.",
+      "order": 2,
+      "status": "DRAFT",
+      "notes": "Ganti \"—\" dengan angka terverifikasi."
+    },
+    {
+      "id": "hl-spm",
+      "label": "Sekolah Pasar Modal",
+      "value": "—",
+      "unitNote": "Data akan diperbarui",
+      "description": "Penyelenggaraan kelas edukasi dasar pasar modal bagi mahasiswa.",
+      "order": 3,
+      "status": "DRAFT",
+      "notes": "Ganti \"—\" dengan jumlah batch SPM terlaksana."
+    },
+    {
+      "id": "hl-participants",
+      "label": "Peserta Edukasi",
+      "value": "—",
+      "unitNote": "Data akan diperbarui",
+      "description": "Mahasiswa dan peserta umum yang pernah mengikuti sesi literasi.",
+      "order": 4,
+      "status": "DRAFT",
+      "notes": "Ganti \"—\" dengan total peserta terverifikasi."
+    }
+  ],
+  "programs": [
+    {
+      "id": "prog-spm",
+      "title": "Sekolah Pasar Modal",
+      "shortSummary": "Kelas pengenalan pasar modal dari nol untuk mahasiswa pemula.",
+      "description": "Program edukasi berjenjang yang membahas dasar-dasar pasar modal Indonesia, cara kerja instrumen investasi, pemahaman risiko, hingga praktik awal secara terarah bagi pemula.",
+      "iconName": "GraduationCap",
+      "audienceTag": "Ramah Pemula & Non-Ekonomi",
+      "ctaLabel": "Lihat Detail Program",
+      "detailPoints": [
+        "Pengenalan konsep dasar saham, reksa dana, dan obligasi secara sederhana.",
+        "Pemahaman manajemen risiko dan psikologi investasi rasional.",
+        "Panduan administratif pengenalan akun belajar pasar modal sesuai ketentuan resmi."
+      ],
+      "order": 1,
+      "status": "DRAFT",
+      "notes": "Pisahkan poin detail dengan tanda | (pipe)."
+    },
+    {
+      "id": "prog-klinik",
+      "title": "Klinik Investasi Syariah",
+      "shortSummary": "Ruang konsultasi dan kajian prinsip pasar modal syariah.",
+      "description": "Sesi pendampingan dan diskusi tematik seputar mekanisme pasar modal syariah, kriteria efek syariah, serta irisan aspek hukum dan kepatuhan syariah untuk mahasiswa FSH.",
+      "iconName": "Scale",
+      "audienceTag": "Perspektif Syariah & Hukum",
+      "ctaLabel": "Lihat Detail Program",
+      "detailPoints": [
+        "Diskusi konsep dasar pasar modal syariah dan fatwa terkait di Indonesia.",
+        "Sesi tanya jawab interaktif bagi mahasiswa yang ingin memahami aspek transaksi syariah.",
+        "Pendampingan literasi dasar secara santai dan bebas intimidasi."
+      ],
+      "order": 2,
+      "status": "DRAFT",
+      "notes": "Deskripsi awal — konfirmasi ke pengurus."
+    },
+    {
+      "id": "prog-riset",
+      "title": "Riset Pasar",
+      "shortSummary": "Pengembangan nalar analitis melalui kajian emiten dan ekonomi.",
+      "description": "Wadah bagi anggota untuk belajar membaca laporan keuangan, mengkaji fenomena ekonomi makro-mikro, serta menyiapkan tim delegasi untuk kompetisi pasar modal tingkat nasional.",
+      "iconName": "LineChart",
+      "audienceTag": "Riset & Delegasi Lomba",
+      "ctaLabel": "Lihat Detail Program",
+      "detailPoints": [
+        "Latihan membaca laporan tahunan dan profil perusahaan terbuka secara sistematis.",
+        "Diskusi kasus aktual pasar modal dan isu regulasi terkini.",
+        "Persiapan penulisan riset dan presentasi untuk lomba pasar modal."
+      ],
+      "order": 3,
+      "status": "DRAFT",
+      "notes": "Deskripsi awal — konfirmasi ke pengurus."
+    },
+    {
+      "id": "prog-kunjungan",
+      "title": "Kunjungan Institusi",
+      "shortSummary": "Audiensi dan belajar langsung ke lembaga ekosistem pasar modal.",
+      "description": "Program kunjungan edukatif ke institusi pasar modal maupun mitra profesional agar mahasiswa memperoleh gambaran nyata mengenai alur kerja industri keuangan dan regulasi.",
+      "iconName": "Building2",
+      "audienceTag": "Wawasan Industri & Kemitraan",
+      "ctaLabel": "Lihat Detail Program",
+      "detailPoints": [
+        "Pengenalan peran regulator, bursa, lembaga kliring, dan kustodian sentral.",
+        "Sesi dialog langsung dengan praktisi pasar modal dan hukum keuangan.",
+        "Membuka peluang kolaborasi pelatihan atau kegiatan bersama mitra."
+      ],
+      "order": 4,
+      "status": "DRAFT",
+      "notes": "Deskripsi awal — konfirmasi ke pengurus."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-seminar",
+      "title": "Seminar Literasi Pasar Modal",
+      "category": "Seminar",
+      "caption": "Dokumentasi Seminar & Kuliah Umum Pasar Modal (Placeholder)",
+      "description": "Ruang untuk foto kegiatan seminar, dialog publik, atau webinar bersama narasumber dari akademisi maupun praktisi pasar modal.",
+      "assetKey": "gallery_seminar",
+      "imagePath": "/assets/gallery/seminar-placeholder.svg",
+      "imageAlt": "Placeholder dokumentasi seminar pasar modal GIBEI FSH",
+      "isPlaceholder": true,
+      "dateLabel": "Arsip Menyusul",
+      "order": 1,
+      "status": "DRAFT",
+      "notes": "Ganti gambar lewat sheet ASSETS key: gallery_seminar."
+    },
+    {
+      "id": "gal-spm",
+      "title": "Pelaksanaan Sekolah Pasar Modal",
+      "category": "Sekolah Pasar Modal",
+      "caption": "Dokumentasi Kelas Sekolah Pasar Modal (Placeholder)",
+      "description": "Ruang untuk foto sesi pembelajaran Sekolah Pasar Modal bersama mahasiswa FSH dan UIN Jakarta.",
+      "assetKey": "gallery_spm",
+      "imagePath": "/assets/gallery/spm-placeholder.svg",
+      "imageAlt": "Placeholder dokumentasi Sekolah Pasar Modal GIBEI FSH",
+      "isPlaceholder": true,
+      "dateLabel": "Arsip Menyusul",
+      "order": 2,
+      "status": "DRAFT",
+      "notes": "Ganti gambar lewat sheet ASSETS key: gallery_spm."
+    },
+    {
+      "id": "gal-kunjungan",
+      "title": "Kunjungan Institusi & Mitra",
+      "category": "Kunjungan Institusi",
+      "caption": "Dokumentasi Kunjungan ke Institusi Pasar Modal (Placeholder)",
+      "description": "Ruang untuk foto kegiatan studi banding atau kunjungan resmi ke lembaga ekosistem pasar modal dan mitra.",
+      "assetKey": "gallery_kunjungan",
+      "imagePath": "/assets/gallery/kunjungan-placeholder.svg",
+      "imageAlt": "Placeholder dokumentasi kunjungan institusi GIBEI FSH",
+      "isPlaceholder": true,
+      "dateLabel": "Arsip Menyusul",
+      "order": 3,
+      "status": "DRAFT",
+      "notes": "Ganti gambar lewat sheet ASSETS key: gallery_kunjungan."
+    },
+    {
+      "id": "gal-rapat",
+      "title": "Rapat & Koordinasi Organisasi",
+      "category": "Rapat & Kegiatan",
+      "caption": "Dokumentasi Rapat Kerja & Kegiatan Internal (Placeholder)",
+      "description": "Ruang untuk foto rapat pengurus, upgrading anggota, dan diskusi rutin internal GIBEI FSH UIN Jakarta.",
+      "assetKey": "gallery_rapat",
+      "imagePath": "/assets/gallery/rapat-placeholder.svg",
+      "imageAlt": "Placeholder dokumentasi rapat dan kegiatan GIBEI FSH",
+      "isPlaceholder": true,
+      "dateLabel": "Arsip Menyusul",
+      "order": 4,
+      "status": "DRAFT",
+      "notes": "Ganti gambar lewat sheet ASSETS key: gallery_rapat."
+    }
+  ],
+  "leadership": {
+    "director": {
+      "id": "lead-director",
+      "roleType": "DIRECTOR",
+      "title": "Direktur Utama",
+      "leaderName": "Nama & Foto Pengurus Menyusul",
+      "divisionCode": "PIMPINAN",
+      "description": "Koordinator utama arah gerak organisasi, tata kelola program kerja, serta representasi kemitraan GIBEI FSH UIN Jakarta.",
+      "assetKey": "team_director",
+      "imagePath": "/assets/team/director-placeholder.svg",
+      "imageAlt": "Placeholder foto Direktur Utama GIBEI FSH",
+      "isPlaceholder": true,
+      "order": 1,
+      "status": "DRAFT",
+      "notes": "Isi nama resmi Direktur Utama jika struktur kabinet sudah ditetapkan."
+    },
+    "divisions": [
+      {
+        "id": "div-edukasi",
+        "roleType": "DIVISION",
+        "title": "Divisi Edukasi & Literasi",
+        "leaderName": "Struktur divisi dapat diedit via Excel",
+        "divisionCode": "DIV-01",
+        "description": "Merancang kurikulum Sekolah Pasar Modal, Klinik Investasi Syariah, dan materi pengenalan bagi mahasiswa pemula.",
+        "assetKey": "team_division",
+        "imagePath": "/assets/team/division-placeholder.svg",
+        "imageAlt": "Placeholder visual divisi GIBEI FSH",
+        "isPlaceholder": true,
+        "order": 2,
+        "status": "DRAFT",
+        "notes": "Sesuaikan nama divisi dengan AD/ART atau kabinet berjalan."
+      },
+      {
+        "id": "div-riset",
+        "roleType": "DIVISION",
+        "title": "Divisi Riset & Analisis Pasar",
+        "leaderName": "Struktur divisi dapat diedit via Excel",
+        "divisionCode": "DIV-02",
+        "description": "Mengelola kelompok studi analisis fundamental/teknikal, kajian ekonomi syariah, dan pembinaan delegasi lomba.",
+        "assetKey": "team_division",
+        "imagePath": "/assets/team/division-placeholder.svg",
+        "imageAlt": "Placeholder visual divisi GIBEI FSH",
+        "isPlaceholder": true,
+        "order": 3,
+        "status": "DRAFT",
+        "notes": "Sesuaikan nama divisi dengan AD/ART atau kabinet berjalan."
+      },
+      {
+        "id": "div-humas",
+        "roleType": "DIVISION",
+        "title": "Divisi Kemitraan & Humas",
+        "leaderName": "Struktur divisi dapat diedit via Excel",
+        "divisionCode": "DIV-03",
+        "description": "Menjembatani komunikasi dengan lembaga pasar modal, perusahaan sekuritas mitra, pembicara, dan kolaborasi antar-kampus.",
+        "assetKey": "team_division",
+        "imagePath": "/assets/team/division-placeholder.svg",
+        "imageAlt": "Placeholder visual divisi GIBEI FSH",
+        "isPlaceholder": true,
+        "order": 4,
+        "status": "DRAFT",
+        "notes": "Sesuaikan nama divisi dengan AD/ART atau kabinet berjalan."
+      },
+      {
+        "id": "div-media",
+        "roleType": "DIVISION",
+        "title": "Divisi Media & Pengembangan SDM",
+        "leaderName": "Struktur divisi dapat diedit via Excel",
+        "divisionCode": "DIV-04",
+        "description": "Mengelola publikasi konten edukasi digital, rekrutmen anggota baru, serta penguatan kapasitas internal organisasi.",
+        "assetKey": "team_division",
+        "imagePath": "/assets/team/division-placeholder.svg",
+        "imageAlt": "Placeholder visual divisi GIBEI FSH",
+        "isPlaceholder": true,
+        "order": 5,
+        "status": "DRAFT",
+        "notes": "Sesuaikan nama divisi dengan AD/ART atau kabinet berjalan."
+      }
+    ]
+  },
+  "partners": {
+    "ecosystem": [
+      {
+        "id": "part-gibei",
+        "name": "Galeri Investasi BEI FSH UIN Jakarta",
+        "shortName": "GIBEI FSH",
+        "groupType": "ECOSYSTEM",
+        "roleDescription": "Unit edukasi dan literasi pasar modal di lingkungan Fakultas Syariah dan Hukum.",
+        "assetKey": "partner_gibei",
+        "imagePath": "/assets/partners/gibei.svg",
+        "imageAlt": "Slot logo GIBEI FSH UIN Jakarta",
+        "isPlaceholder": true,
+        "verificationNote": "Slot aset logo resmi menyusul",
+        "websiteUrl": "",
+        "order": 1,
+        "status": "DRAFT",
+        "notes": "Identitas galeri internal."
+      },
+      {
+        "id": "part-idx",
+        "name": "Bursa Efek Indonesia (BEI / IDX)",
+        "shortName": "BEI / IDX",
+        "groupType": "ECOSYSTEM",
+        "roleDescription": "Institusi penyelenggara dan pengembang ekosistem Galeri Investasi di perguruan tinggi.",
+        "assetKey": "partner_idx",
+        "imagePath": "/assets/partners/idx.svg",
+        "imageAlt": "Slot logo Bursa Efek Indonesia (IDX)",
+        "isPlaceholder": true,
+        "verificationNote": "Gunakan logo resmi sesuai izin & pedoman merek",
+        "websiteUrl": "",
+        "order": 2,
+        "status": "DRAFT",
+        "notes": "Institusi ekosistem pasar modal."
+      },
+      {
+        "id": "part-ojk",
+        "name": "Otoritas Jasa Keuangan (OJK)",
+        "shortName": "OJK",
+        "groupType": "ECOSYSTEM",
+        "roleDescription": "Regulator dan pengawas sektor jasa keuangan serta program literasi keuangan nasional.",
+        "assetKey": "partner_ojk",
+        "imagePath": "/assets/partners/ojk.svg",
+        "imageAlt": "Slot logo Otoritas Jasa Keuangan (OJK)",
+        "isPlaceholder": true,
+        "verificationNote": "Gunakan logo resmi sesuai izin & pedoman merek",
+        "websiteUrl": "",
+        "order": 3,
+        "status": "DRAFT",
+        "notes": "Institusi ekosistem pasar modal."
+      },
+      {
+        "id": "part-ksei",
+        "name": "PT Kustodian Sentral Efek Indonesia (KSEI)",
+        "shortName": "KSEI",
+        "groupType": "ECOSYSTEM",
+        "roleDescription": "Lembaga penyimpanan dan penyelesaian transaksi efek di pasar modal Indonesia.",
+        "assetKey": "partner_ksei",
+        "imagePath": "/assets/partners/ksei.svg",
+        "imageAlt": "Slot logo KSEI",
+        "isPlaceholder": true,
+        "verificationNote": "Gunakan logo resmi sesuai izin & pedoman merek",
+        "websiteUrl": "",
+        "order": 4,
+        "status": "DRAFT",
+        "notes": "Institusi ekosistem pasar modal."
+      },
+      {
+        "id": "part-idclear",
+        "name": "PT Kliring Penjaminan Efek Indonesia (IDClear)",
+        "shortName": "IDClear",
+        "groupType": "ECOSYSTEM",
+        "roleDescription": "Lembaga kliring dan penjaminan penyelesaian transaksi bursa.",
+        "assetKey": "partner_idclear",
+        "imagePath": "/assets/partners/idclear.svg",
+        "imageAlt": "Slot logo IDClear",
+        "isPlaceholder": true,
+        "verificationNote": "Gunakan logo resmi sesuai izin & pedoman merek",
+        "websiteUrl": "",
+        "order": 5,
+        "status": "DRAFT",
+        "notes": "Institusi ekosistem pasar modal."
+      }
+    ],
+    "securitiesOrPartners": [
+      {
+        "id": "part-ikisi",
+        "name": "IKISI (Perlu Konfirmasi Nama Lengkap & Status)",
+        "shortName": "IKISI",
+        "groupType": "SECURITIES_OR_PARTNER",
+        "roleDescription": "Slot perusahaan sekuritas atau mitra kolaborasi yang tercatat dalam catatan brief awal.",
+        "assetKey": "partner_ikisi",
+        "imagePath": "/assets/partners/ikisi.svg",
+        "imageAlt": "Slot logo mitra IKISI (perlu konfirmasi)",
+        "isPlaceholder": true,
+        "verificationNote": "Nama lengkap dan status kemitraan resmi wajib dikonfirmasi sebelum rilis publik.",
+        "websiteUrl": "",
+        "order": 1,
+        "status": "DRAFT",
+        "notes": "Kelompok terpisah: SECURITIES_OR_PARTNER."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "id": "faq-1",
+      "question": "Apa itu GIBEI FSH UIN Jakarta?",
+      "answer": "GIBEI FSH (Galeri Investasi Bursa Efek Indonesia Fakultas Syariah dan Hukum) adalah wadah edukasi, riset, dan literasi pasar modal di lingkungan FSH UIN Syarif Hidayatullah Jakarta bagi mahasiswa maupun masyarakat kampus.",
+      "category": "Umum",
+      "order": 1,
+      "status": "DRAFT",
+      "notes": "FAQ generik 1."
+    },
+    {
+      "id": "faq-2",
+      "question": "Siapa saja yang dapat mengikuti kegiatan GIBEI FSH?",
+      "answer": "Kegiatan edukasi terbuka bagi seluruh mahasiswa FSH maupun jurusan lain di UIN Jakarta (termasuk mahasiswa non-ekonomi) yang ingin belajar mengenal pasar modal dari dasar.",
+      "category": "Kepesertaan",
+      "order": 2,
+      "status": "DRAFT",
+      "notes": "FAQ generik 2."
+    },
+    {
+      "id": "faq-3",
+      "question": "Apa itu Sekolah Pasar Modal (SPM)?",
+      "answer": "Sekolah Pasar Modal adalah program edukasi terstruktur yang membahas konsep dasar pasar modal, pengenalan instrumen investasi, manajemen risiko, dan tata cara berinvestasi secara legal dan rasional.",
+      "category": "Program",
+      "order": 3,
+      "status": "DRAFT",
+      "notes": "FAQ generik 3."
+    },
+    {
+      "id": "faq-4",
+      "question": "Bagaimana cara mengikuti kegiatan atau bergabung menjadi anggota?",
+      "answer": "Informasi jadwal kegiatan dan pembukaan rekrutmen akan diperbarui oleh pengurus. Anda dapat menggunakan formulir pratinjau kontak atau menghubungi narahubung resmi setelah tautan kontak diaktifkan di Excel.",
+      "category": "Pendaftaran",
+      "order": 4,
+      "status": "DRAFT",
+      "notes": "FAQ generik 4."
+    },
+    {
+      "id": "faq-5",
+      "question": "Bagaimana menghubungi GIBEI FSH untuk kolaborasi, lomba, atau pelatihan?",
+      "answer": "Mitra eksternal, himpunan mahasiswa, atau instansi dapat menghubungi narahubung kemitraan melalui saluran kontak resmi pada bagian Kontak di halaman ini setelah diisi oleh pengurus.",
+      "category": "Kemitraan",
+      "order": 5,
+      "status": "DRAFT",
+      "notes": "FAQ generik 5."
+    }
+  ],
+  "contact": {
+    "whatsapp": {
+      "key": "whatsapp",
+      "label": "WhatsApp Narahubung",
+      "value": "Belum dikonfigurasi (isi nomor/link di Excel)",
+      "url": "",
+      "status": "DRAFT",
+      "notes": "Isi format https://wa.me/628xxxxxxxxxx saat nomor resmi aktif."
+    },
+    "instagram": {
+      "key": "instagram",
+      "label": "Instagram",
+      "value": "Akun belum ditautkan",
+      "url": "",
+      "status": "DRAFT",
+      "notes": "Contoh value: @gibeifsh_uinjkt & url: https://instagram.com/..."
+    },
+    "tiktok": {
+      "key": "tiktok",
+      "label": "TikTok",
+      "value": "Akun belum ditautkan",
+      "url": "",
+      "status": "DRAFT",
+      "notes": "Isi handle & url resmi saat tersedia."
+    },
+    "linkedin": {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "value": "Akun belum ditautkan",
+      "url": "",
+      "status": "DRAFT",
+      "notes": "Isi halaman LinkedIn organisasi resmi saat tersedia."
+    },
+    "email": {
+      "key": "email",
+      "label": "Email Kemitraan",
+      "value": "Belum dikonfigurasi (isi di Excel)",
+      "url": "",
+      "status": "DRAFT",
+      "notes": "Format url: mailto:email@contoh.ac.id"
+    },
+    "location": {
+      "key": "location",
+      "label": "Lokasi Galeri",
+      "value": "Fakultas Syariah dan Hukum, UIN Syarif Hidayatullah Jakarta (Detail ruangan menyusul)",
+      "url": "",
+      "status": "DRAFT",
+      "notes": "Isi detail gedung/lantai dan link Google Maps di kolom url jika ada."
+    }
+  },
+  "assets": {
+    "brand_logo": {
+      "assetKey": "brand_logo",
+      "category": "brand",
+      "label": "Logo GIBEI FSH",
+      "filePath": "/assets/brand/gibei-logo.svg",
+      "altText": "Logo GIBEI FSH UIN Jakarta",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ganti dengan logo PNG/SVG/WebP resmi."
+    },
+    "hero_illustration": {
+      "assetKey": "hero_illustration",
+      "category": "brand",
+      "label": "Ilustrasi Hero",
+      "filePath": "/assets/brand/hero-illustration.svg",
+      "altText": "Ilustrasi dekoratif grafik pasar modal GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ilustrasi utama hero."
+    },
+    "gallery_seminar": {
+      "assetKey": "gallery_seminar",
+      "category": "gallery",
+      "label": "Foto Seminar",
+      "filePath": "/assets/gallery/seminar-placeholder.svg",
+      "altText": "Placeholder dokumentasi seminar pasar modal GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Simpan foto baru di public/assets/gallery/."
+    },
+    "gallery_spm": {
+      "assetKey": "gallery_spm",
+      "category": "gallery",
+      "label": "Foto Sekolah Pasar Modal",
+      "filePath": "/assets/gallery/spm-placeholder.svg",
+      "altText": "Placeholder dokumentasi Sekolah Pasar Modal GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Disarankan format .webp atau .avif."
+    },
+    "gallery_kunjungan": {
+      "assetKey": "gallery_kunjungan",
+      "category": "gallery",
+      "label": "Foto Kunjungan Institusi",
+      "filePath": "/assets/gallery/kunjungan-placeholder.svg",
+      "altText": "Placeholder dokumentasi kunjungan institusi GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Disarankan rasio 16:10 atau 3:2."
+    },
+    "gallery_rapat": {
+      "assetKey": "gallery_rapat",
+      "category": "gallery",
+      "label": "Foto Rapat & Kegiatan",
+      "filePath": "/assets/gallery/rapat-placeholder.svg",
+      "altText": "Placeholder dokumentasi rapat dan kegiatan GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Simpan foto baru di public/assets/gallery/."
+    },
+    "team_director": {
+      "assetKey": "team_director",
+      "category": "team",
+      "label": "Foto Direktur Utama",
+      "filePath": "/assets/team/director-placeholder.svg",
+      "altText": "Placeholder foto Direktur Utama GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Simpan foto pengurus di public/assets/team/."
+    },
+    "team_division": {
+      "assetKey": "team_division",
+      "category": "team",
+      "label": "Visual Divisi",
+      "filePath": "/assets/team/division-placeholder.svg",
+      "altText": "Placeholder visual divisi GIBEI FSH",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Bisa dibuat per divisi jika foto tersedia."
+    },
+    "partner_gibei": {
+      "assetKey": "partner_gibei",
+      "category": "partners",
+      "label": "Logo GIBEI FSH",
+      "filePath": "/assets/partners/gibei.svg",
+      "altText": "Slot logo GIBEI FSH UIN Jakarta",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ganti jika logo resmi beresolusi tinggi tersedia."
+    },
+    "partner_idx": {
+      "assetKey": "partner_idx",
+      "category": "partners",
+      "label": "Logo BEI / IDX",
+      "filePath": "/assets/partners/idx.svg",
+      "altText": "Slot logo Bursa Efek Indonesia (IDX)",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ganti dengan aset logo resmi BEI."
+    },
+    "partner_ojk": {
+      "assetKey": "partner_ojk",
+      "category": "partners",
+      "label": "Logo OJK",
+      "filePath": "/assets/partners/ojk.svg",
+      "altText": "Slot logo Otoritas Jasa Keuangan (OJK)",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ganti dengan aset logo resmi OJK."
+    },
+    "partner_ksei": {
+      "assetKey": "partner_ksei",
+      "category": "partners",
+      "label": "Logo KSEI",
+      "filePath": "/assets/partners/ksei.svg",
+      "altText": "Slot logo KSEI",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ganti dengan aset logo resmi KSEI."
+    },
+    "partner_idclear": {
+      "assetKey": "partner_idclear",
+      "category": "partners",
+      "label": "Logo IDClear",
+      "filePath": "/assets/partners/idclear.svg",
+      "altText": "Slot logo IDClear",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Ganti dengan aset logo resmi IDClear."
+    },
+    "partner_ikisi": {
+      "assetKey": "partner_ikisi",
+      "category": "partners",
+      "label": "Logo IKISI (Draft)",
+      "filePath": "/assets/partners/ikisi.svg",
+      "altText": "Slot logo mitra IKISI (perlu konfirmasi)",
+      "isPlaceholder": true,
+      "status": "DRAFT",
+      "notes": "Konfirmasi nama perusahaan & logo resmi."
+    }
+  }
+}

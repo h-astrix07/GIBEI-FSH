@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" role="img" aria-label="Placeholder Visual Divisi">
+  <rect width="240" height="160" rx="16" fill="#F8FAFC"/>
+  <rect x="4" y="4" width="232" height="152" rx="14" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="28" y="32" width="184" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="88" cy="76" r="16" fill="#FEF2F2" stroke="#7A0000" stroke-width="2"/>
+  <circle cx="120" cy="72" r="18" fill="#FEF2F2" stroke="#7A0000" stroke-width="2"/>
+  <circle cx="152" cy="76" r="16" fill="#FEF2F2" stroke="#7A0000" stroke-width="2"/>
+  <text x="120" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B">VISUAL DIVISI (PLACEHOLDER)</text>
+</svg>

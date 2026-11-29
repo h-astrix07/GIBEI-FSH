@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" role="img" aria-label="Placeholder Foto Kunjungan Institusi">
+  <rect width="640" height="420" rx="20" fill="#F8FAFC"/>
+  <path d="M0 84H640M0 168H640M0 252H640M0 336H640M128 0V420M256 0V420M384 0V420M512 0V420" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="64" y="64" width="512" height="292" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="210" y="114" width="220" height="128" rx="12" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M242 242V150L320 124L398 150V242" stroke="#7A0000" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="268" y="168" width="20" height="28" rx="3" fill="#1E293B" opacity="0.25"/>
+  <rect x="310" y="168" width="20" height="28" rx="3" fill="#1E293B" opacity="0.25"/>
+  <rect x="352" y="168" width="20" height="28" rx="3" fill="#1E293B" opacity="0.25"/>
+  <rect x="298" y="210" width="44" height="32" rx="4" fill="#7A0000"/>
+  <text x="320" y="302" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="700" fill="#1E293B">Placeholder Dokumentasi: Kunjungan Institusi</text>
+  <text x="320" y="326" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" fill="#64748B">Ganti aset di public/assets/gallery/ &amp; sheet GALLERY pada Excel</text>
+</svg>
