@@ -29,7 +29,7 @@ const DEFAULT_FALLBACK = {
     badgeText: 'Prototipe Profil • Edukasi Pasar Modal Mahasiswa',
     headline: 'Pasar Modal Bukan Hanya untuk Anak Ekonomi.',
     subheadline:
-      'Kenali pasar modal, bangun wawasan finansial, dan temukan ruang untuk berkembang bersama GIBEI FSH UIN Jakarta.',
+      'Temukan ruang untuk belajar, memahami, dan mengeksplorasi dunia pasar modal bersama GIBEI FSH UIN Jakarta.',
     primaryCtaLabel: 'Jelajahi Program',
     primaryCtaTarget: '#programs',
     secondaryCtaLabel: 'Kenali GIBEI',

@@ -1,173 +1,258 @@
-import { useEffect, useState } from 'react';
-import { ArrowRight, Check, X } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowRight, Check, ChevronDown } from 'lucide-react';
 import type { ProgramItem } from '../types/content';
 import { DraftBadge } from './DraftBadge';
 import { DynamicIcon } from './DynamicIcon';
+import { Reveal } from './Reveal';
 
 interface ProgramsSectionProps {
   programs: ProgramItem[];
   onQuickContactClick: (topic?: string) => void;
 }
 
-export function ProgramsSection({ programs, onQuickContactClick }: ProgramsSectionProps) {
-  const [selectedProgram, setSelectedProgram] = useState<ProgramItem | null>(null);
+function ProgramVisualArtwork({ index }: { index: number }) {
+  if (index === 0) {
+    return (
+      <svg viewBox="0 0 280 150" fill="none" className="h-auto w-full" aria-hidden="true">
+        <path d="M0 30H280M0 75H280M0 120H280" stroke="rgba(255,255,255,0.08)" strokeWidth="1" />
+        <rect x="22" y="88" width="28" height="44" rx="4" fill="#334155" />
+        <rect x="64" y="68" width="28" height="64" rx="4" fill="#7A0000" />
+        <rect x="106" y="48" width="28" height="84" rx="4" fill="#B91C1C" />
+        <rect x="148" y="30" width="28" height="102" rx="4" fill="#DC2626" />
+        <path d="M24 72L78 52L120 38L162 20L248 18" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" />
+        <circle cx="248" cy="18" r="5" fill="#DC2626" stroke="#FFFFFF" strokeWidth="2" />
+      </svg>
+    );
+  }
+  if (index === 1) {
+    return (
+      <svg viewBox="0 0 280 150" fill="none" className="h-auto w-full" aria-hidden="true">
+        <circle cx="140" cy="75" r="52" stroke="#7A0000" strokeOpacity="0.2" strokeWidth="1.5" />
+        <circle cx="140" cy="75" r="34" stroke="#7A0000" strokeWidth="2" />
+        <path d="M92 75H188M140 27V123" stroke="#1E293B" strokeOpacity="0.25" strokeWidth="1.5" />
+        <circle cx="140" cy="75" r="8" fill="#7A0000" />
+      </svg>
+    );
+  }
+  if (index === 2) {
+    return (
+      <svg viewBox="0 0 280 150" fill="none" className="h-auto w-full" aria-hidden="true">
+        <path d="M20 122L68 92L116 106L172 52L218 68L260 28" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="172" cy="52" r="6" fill="#0B0D11" stroke="#FFFFFF" strokeWidth="2.5" />
+        <circle cx="260" cy="28" r="7" fill="#FFFFFF" />
+        <rect x="20" y="24" width="66" height="22" rx="11" fill="rgba(255,255,255,0.16)" />
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 280 150" fill="none" className="h-auto w-full" aria-hidden="true">
+      <rect x="34" y="34" width="56" height="92" rx="6" stroke="#1E293B" strokeOpacity="0.25" strokeWidth="2" />
+      <rect x="112" y="20" width="56" height="106" rx="6" fill="#14181F" />
+      <rect x="190" y="48" width="56" height="78" rx="6" fill="#7A0000" />
+      <path d="M18 126H262" stroke="#1E293B" strokeWidth="2" />
+    </svg>
+  );
+}
 
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setSelectedProgram(null);
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, []);
+export function ProgramsSection({ programs, onQuickContactClick }: ProgramsSectionProps) {
+  const [expandedId, setExpandedId] = useState<string | null>(programs[0]?.id ?? null);
 
   return (
-    <section id="programs" className="border-b border-slate-200 bg-[#F8FAFC] py-16 sm:py-20 lg:py-24">
+    <section
+      id="programs"
+      className="relative overflow-hidden bg-[#F3F0EA] py-16 sm:py-24 lg:py-28"
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
-          <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#7A0000]">
-              04 • Program &amp; Kegiatan
-            </p>
-            <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-[#1E293B] sm:text-4xl">
-              Program Utama Edukasi &amp; Pengembangan
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-              Dirancang agar mahasiswa baru maupun tingkat lanjut dapat mengenal pasar modal secara bertahap, rasional, dan aplikatif.
+        <Reveal>
+          <div className="grid gap-6 border-b border-[#1E293B]/15 pb-10 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-7">
+              <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7A0000]">
+                04 // PROGRAM UNGGULAN
+              </p>
+              <h2 className="mt-2 font-display text-3xl font-extrabold leading-[1.03] tracking-[-0.03em] text-[#1E293B] sm:text-5xl">
+                Ruang Belajar &amp; Eksplorasi Nyata.
+              </h2>
+            </div>
+            <p className="text-sm leading-relaxed text-[#1E293B]/75 sm:text-base lg:col-span-5">
+              Setiap program dirancang dengan pendekatan bertahap — mulai dari pengenalan instrumen dasar untuk pemula hingga riset emiten dan kunjungan industri.
             </p>
           </div>
-          <p className="text-xs font-medium text-slate-500">
-            Seluruh program dapat diperbarui melalui sheet <code className="font-semibold text-[#1E293B]">PROGRAMS</code>
-          </p>
-        </div>
+        </Reveal>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {programs.map((program) => (
-            <article
-              key={program.id}
-              className="group flex flex-col justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-xs transition duration-200 hover:-translate-y-1 hover:border-[#7A0000]/35 hover:shadow-lg"
-            >
-              <div>
-                <div className="flex items-start justify-between gap-2">
-                  <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-red-50 text-[#7A0000] transition duration-200 group-hover:bg-[#7A0000] group-hover:text-white">
-                    <DynamicIcon name={program.iconName} className="h-6 w-6" />
-                  </span>
-                  <DraftBadge status={program.status} label="Draft" />
-                </div>
+        {/* Distinct Alternating Editorial Compositions per Program */}
+        <div className="mt-12 space-y-8">
+          {programs.map((program, idx) => {
+            const isExpanded = expandedId === program.id;
+            const numLabel = String(idx + 1).padStart(2, '0');
 
-                <span className="mt-4 inline-block rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700">
-                  {program.audienceTag}
-                </span>
+            // Alternate distinct visual surfaces so no two consecutive programs feel identical
+            const variant = idx % 4;
+            const surfaceClass =
+              variant === 0
+                ? 'bg-[#14181F] text-white border-[#14181F]'
+                : variant === 1
+                ? 'bg-white text-[#1E293B] border-[#1E293B]/15'
+                : variant === 2
+                ? 'bg-[#7A0000] text-white border-[#7A0000]'
+                : 'bg-white/70 text-[#1E293B] border-[#1E293B]/20';
 
-                <h3 className="mt-3 font-display text-lg font-bold text-[#1E293B] group-hover:text-[#7A0000]">
-                  {program.title}
-                </h3>
+            const isDark = variant === 0 || variant === 2;
 
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                  {program.description}
-                </p>
-              </div>
-
-              <div className="mt-6 border-t border-slate-100 pt-4">
-                <button
-                  type="button"
-                  onClick={() => setSelectedProgram(program)}
-                  className="inline-flex w-full cursor-pointer items-center justify-between rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2.5 text-xs font-semibold text-[#1E293B] transition hover:border-[#7A0000] hover:bg-[#7A0000] hover:text-white"
+            return (
+              <Reveal key={program.id} delayMs={idx * 50}>
+                <article
+                  className={`group relative overflow-hidden rounded-2xl border p-6 transition duration-300 hover:-translate-y-1 sm:p-8 lg:p-10 ${surfaceClass}`}
                 >
-                  <span>{program.ctaLabel}</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </button>
-              </div>
-            </article>
-          ))}
+                  <div className="grid items-center gap-8 lg:grid-cols-12">
+                    {/* Visual & Number Block (Alternates side on desktop) */}
+                    <div
+                      className={`lg:col-span-4 ${
+                        idx % 2 === 1 ? 'lg:order-2' : ''
+                      }`}
+                    >
+                      <div
+                        className={`relative overflow-hidden rounded-xl border p-5 ${
+                          isDark
+                            ? 'border-white/15 bg-black/20'
+                            : 'border-[#1E293B]/10 bg-[#F3F0EA]/70'
+                        }`}
+                      >
+                        <div className="flex items-center justify-between">
+                          <span
+                            className={`font-display text-4xl font-extrabold tracking-[-0.04em] ${
+                              isDark ? 'text-white/25' : 'text-[#1E293B]/20'
+                            }`}
+                          >
+                            {numLabel}
+                          </span>
+                          <span
+                            className={`inline-flex h-11 w-11 items-center justify-center rounded-full ${
+                              variant === 2
+                                ? 'bg-white text-[#7A0000]'
+                                : isDark
+                                ? 'bg-[#7A0000] text-white'
+                                : 'bg-[#1E293B] text-white'
+                            }`}
+                          >
+                            <DynamicIcon name={program.iconName} className="h-5 w-5" />
+                          </span>
+                        </div>
+                        <div className="mt-4">
+                          <ProgramVisualArtwork index={variant} />
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Editorial Copy & Interactive Disclosure */}
+                    <div
+                      className={`lg:col-span-8 ${
+                        idx % 2 === 1 ? 'lg:order-1' : ''
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-center gap-3">
+                        <span
+                          className={`rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] ${
+                            variant === 2
+                              ? 'bg-white/15 text-white'
+                              : isDark
+                              ? 'bg-red-500/20 text-red-200'
+                              : 'bg-[#7A0000]/10 text-[#7A0000]'
+                          }`}
+                        >
+                          {program.audienceTag}
+                        </span>
+                        <DraftBadge status={program.status} label="Draft" />
+                      </div>
+
+                      <h3 className="mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-4xl">
+                        {program.title}
+                      </h3>
+
+                      <p
+                        className={`mt-3 max-w-prose text-sm leading-relaxed sm:text-base ${
+                          isDark ? 'text-slate-200' : 'text-[#1E293B]/80'
+                        }`}
+                      >
+                        {program.description}
+                      </p>
+
+                      {isExpanded && program.detailPoints.length > 0 ? (
+                        <div
+                          id={`program-details-${program.id}`}
+                          className={`mt-6 border-l-2 pl-4 sm:pl-5 ${
+                            isDark ? 'border-white/40' : 'border-[#7A0000]'
+                          }`}
+                        >
+                          <p
+                            className={`text-xs font-bold uppercase tracking-[0.14em] ${
+                              isDark ? 'text-white/75' : 'text-[#7A0000]'
+                            }`}
+                          >
+                            Cakupan Aktivitas &amp; Pembelajaran
+                          </p>
+                          <ul className="mt-2.5 space-y-2">
+                            {program.detailPoints.map((point) => (
+                              <li
+                                key={point}
+                                className={`flex items-start gap-2.5 text-sm leading-relaxed ${
+                                  isDark ? 'text-slate-100' : 'text-[#1E293B]/85'
+                                }`}
+                              >
+                                <Check
+                                  className={`mt-1 h-4 w-4 shrink-0 ${
+                                    isDark ? 'text-red-300' : 'text-[#7A0000]'
+                                  }`}
+                                  aria-hidden="true"
+                                />
+                                <span>{point}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ) : null}
+
+                      <div className="mt-6 flex flex-wrap items-center gap-3">
+                        <button
+                          type="button"
+                          onClick={() => setExpandedId(isExpanded ? null : program.id)}
+                          aria-expanded={isExpanded}
+                          aria-controls={`program-details-${program.id}`}
+                          className={`inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-full px-5 text-xs font-bold uppercase tracking-wider transition duration-200 ${
+                            isDark
+                              ? 'bg-white text-[#14181F] hover:bg-red-100'
+                              : 'bg-[#1E293B] text-white hover:bg-[#7A0000]'
+                          }`}
+                        >
+                          <span>{isExpanded ? 'Tutup Rincian' : program.ctaLabel}</span>
+                          <ChevronDown
+                            className={`h-4 w-4 transition-transform duration-200 ${
+                              isExpanded ? 'rotate-180' : ''
+                            }`}
+                            aria-hidden="true"
+                          />
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => onQuickContactClick(`Tanya Program: ${program.title}`)}
+                          className={`inline-flex min-h-[44px] cursor-pointer items-center gap-1.5 rounded-full border px-5 text-xs font-bold uppercase tracking-wider transition duration-200 ${
+                            isDark
+                              ? 'border-white/30 text-white hover:border-white hover:bg-white/10'
+                              : 'border-[#1E293B]/25 text-[#1E293B] hover:border-[#7A0000] hover:text-[#7A0000]'
+                          }`}
+                        >
+                          <span>Tanyakan Program</span>
+                          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
-
-      {/* Accessible Program Detail Modal */}
-      {selectedProgram ? (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="program-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/55 p-4 backdrop-blur-xs"
-          onClick={() => setSelectedProgram(null)}
-        >
-          <div
-            className="relative w-full max-w-xl rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-8"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={() => setSelectedProgram(null)}
-              aria-label="Tutup detail program"
-              className="absolute right-5 top-5 inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-xl border border-slate-200 text-slate-500 transition hover:bg-slate-100 hover:text-[#1E293B]"
-            >
-              <X className="h-4 w-4" />
-            </button>
-
-            <div className="flex flex-wrap items-center gap-2.5 pr-10">
-              <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-red-50 text-[#7A0000]">
-                <DynamicIcon name={selectedProgram.iconName} className="h-5 w-5" />
-              </span>
-              <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
-                {selectedProgram.audienceTag}
-              </span>
-              <DraftBadge status={selectedProgram.status} />
-            </div>
-
-            <h3
-              id="program-modal-title"
-              className="mt-4 font-display text-2xl font-extrabold text-[#1E293B]"
-            >
-              {selectedProgram.title}
-            </h3>
-
-            <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-              {selectedProgram.description}
-            </p>
-
-            {selectedProgram.detailPoints.length > 0 ? (
-              <div className="mt-6 rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4 sm:p-5">
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                  Cakupan Materi &amp; Aktivitas (Draft)
-                </p>
-                <ul className="mt-3 space-y-2.5">
-                  {selectedProgram.detailPoints.map((point) => (
-                    <li key={point} className="flex items-start gap-2.5 text-sm text-slate-700">
-                      <Check
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#7A0000]"
-                        aria-hidden="true"
-                      />
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
-
-            <div className="mt-6 flex flex-wrap items-center justify-end gap-3">
-              <button
-                type="button"
-                onClick={() => setSelectedProgram(null)}
-                className="cursor-pointer rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
-              >
-                Tutup
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  const topicTitle = selectedProgram.title;
-                  setSelectedProgram(null);
-                  onQuickContactClick(`Tanya Program: ${topicTitle}`);
-                }}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#7A0000] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#B91C1C]"
-              >
-                Tanyakan Program Ini
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </button>
-            </div>
-          </div>
-        </div>
-      ) : null}
     </section>
   );
 }

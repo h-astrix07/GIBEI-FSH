@@ -4,16 +4,20 @@
   :root {
     --color-primary: #7a0000;
     --color-secondary: #b91c1c;
+    --color-crimson: #dc2626;
     --color-navy: #1e293b;
-    --color-bg: #f8fafc;
-    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --color-obsidian: #0b0d11;
+    --color-charcoal: #14181f;
+    --color-warm: #f3f0ea;
+    --color-white: #ffffff;
+    --font-display: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
     --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   }
 
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: var(--color-bg);
+    background-color: var(--color-obsidian);
     color: var(--color-navy);
   }
 
@@ -26,12 +30,80 @@
   }
 
   section[id] {
-    scroll-margin-top: 5.25rem;
+    scroll-margin-top: 4.5rem;
   }
 
   *:focus-visible {
-    outline: 2px solid #7a0000;
+    outline: 2px solid #b91c1c;
     outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-outline-light {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.14);
+}
+
+.text-outline-dark {
+  color: transparent;
+  -webkit-text-stroke: 1.25px rgba(30, 41, 59, 0.16);
+}
+
+.text-outline-burgundy {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.32);
+}
+
+@keyframes drawStroke {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes subtleFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-draw-stroke {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 0;
+  animation: drawStroke 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 7s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marqueeScroll 28s linear infinite;
+}
+
+@media (max-width: 767px) {
+  .animate-subtle-float,
+  .animate-marquee {
+    animation: none;
   }
 }
 

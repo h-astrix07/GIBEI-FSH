@@ -163,7 +163,7 @@ async function main() {
     [
       { key: 'badge_text', value: 'Prototipe Profil • Edukasi Pasar Modal Mahasiswa', status: 'DRAFT', notes: 'Label kecil di atas headline' },
       { key: 'headline', value: 'Pasar Modal Bukan Hanya untuk Anak Ekonomi.', status: 'DRAFT', notes: 'Headline utama hero (dapat diedit kating)' },
-      { key: 'subheadline', value: 'Kenali pasar modal, bangun wawasan finansial, dan temukan ruang untuk berkembang bersama GIBEI FSH UIN Jakarta.', status: 'DRAFT', notes: 'Kalimat pengantar di bawah headline' },
+      { key: 'subheadline', value: 'Temukan ruang untuk belajar, memahami, dan mengeksplorasi dunia pasar modal bersama GIBEI FSH UIN Jakarta.', status: 'DRAFT', notes: 'Kalimat pengantar di bawah headline' },
       { key: 'primary_cta_label', value: 'Jelajahi Program', status: 'APPROVED', notes: 'Tombol utama hero' },
       { key: 'primary_cta_target', value: '#programs', status: 'APPROVED', notes: 'Target section tombol utama' },
       { key: 'secondary_cta_label', value: 'Kenali GIBEI', status: 'APPROVED', notes: 'Tombol kedua hero' },
