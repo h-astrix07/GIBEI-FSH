@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T10:21:36.032Z",
+    "generatedAt": "2026-12-02T09:26:03.450Z",
     "source": "excel",
     "warnings": []
   },
@@ -570,11 +570,11 @@
       "assetKey": "brand_logo",
       "category": "brand",
       "label": "Logo GIBEI FSH",
-      "filePath": "/assets/brand/gibei-logo.svg",
+      "filePath": "/assets/brand/gibei-logo.png",
       "altText": "Logo GIBEI FSH UIN Jakarta",
-      "isPlaceholder": true,
-      "status": "DRAFT",
-      "notes": "Ganti dengan logo PNG/SVG/WebP resmi."
+      "isPlaceholder": false,
+      "status": "APPROVED",
+      "notes": "Logo resmi GIBEI FSH UIN Jakarta."
     },
     "hero_illustration": {
       "assetKey": "hero_illustration",

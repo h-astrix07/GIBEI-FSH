@@ -819,7 +819,7 @@ async function main() {
       { header: 'notes', key: 'notes', width: 36 },
     ],
     [
-      { asset_key: 'brand_logo', category: 'brand', label: 'Logo GIBEI FSH', file_path: '/assets/brand/gibei-logo.svg', alt_text: 'Logo GIBEI FSH UIN Jakarta', is_placeholder: 'TRUE', status: 'DRAFT', notes: 'Ganti dengan logo PNG/SVG/WebP resmi.' },
+      { asset_key: 'brand_logo', category: 'brand', label: 'Logo GIBEI FSH', file_path: '/assets/brand/gibei-logo.png', alt_text: 'Logo GIBEI FSH UIN Jakarta', is_placeholder: 'FALSE', status: 'APPROVED', notes: 'Logo resmi GIBEI FSH UIN Jakarta.' },
       { asset_key: 'hero_illustration', category: 'brand', label: 'Ilustrasi Hero', file_path: '/assets/brand/hero-illustration.svg', alt_text: 'Ilustrasi dekoratif grafik pasar modal GIBEI FSH', is_placeholder: 'TRUE', status: 'DRAFT', notes: 'Ilustrasi utama hero.' },
       { asset_key: 'gallery_seminar', category: 'gallery', label: 'Foto Seminar', file_path: '/assets/gallery/seminar-placeholder.svg', alt_text: 'Placeholder dokumentasi seminar pasar modal GIBEI FSH', is_placeholder: 'TRUE', status: 'DRAFT', notes: 'Simpan foto baru di public/assets/gallery/.' },
       { asset_key: 'gallery_spm', category: 'gallery', label: 'Foto Sekolah Pasar Modal', file_path: '/assets/gallery/spm-placeholder.svg', alt_text: 'Placeholder dokumentasi Sekolah Pasar Modal GIBEI FSH', is_placeholder: 'TRUE', status: 'DRAFT', notes: 'Disarankan format .webp atau .avif.' },

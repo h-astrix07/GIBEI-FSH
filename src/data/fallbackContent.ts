@@ -564,10 +564,10 @@ export const fallbackContent: SiteContent = {
       assetKey: 'brand_logo',
       category: 'brand',
       label: 'Logo GIBEI FSH',
-      filePath: '/assets/brand/gibei-logo.svg',
+      filePath: '/assets/brand/gibei-logo.png',
       altText: 'Logo GIBEI FSH UIN Jakarta',
-      isPlaceholder: true,
-      status: 'DRAFT',
+      isPlaceholder: false,
+      status: 'APPROVED',
     },
     hero_illustration: {
       assetKey: 'hero_illustration',

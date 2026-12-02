@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { MessageCircle } from 'lucide-react';
 import { getSiteContent } from './data/useSiteContent';
 import { Navbar } from './components/Navbar';
+import { BrandIntro } from './components/BrandIntro';
 import { HeroSection } from './components/HeroSection';
 import { BrandStatementSection } from './components/BrandStatementSection';
 import { AboutSection } from './components/AboutSection';
@@ -19,7 +20,7 @@ export function App() {
   const [selectedTopic, setSelectedTopic] = useState<string>('');
 
   const brandLogoAsset = content.assets.brand_logo;
-  const logoPath = brandLogoAsset?.filePath || '/assets/brand/gibei-logo.svg';
+  const logoPath = brandLogoAsset?.filePath || '/assets/brand/gibei-logo.png';
   const logoAlt = brandLogoAsset?.altText || 'Logo GIBEI FSH UIN Jakarta';
 
   useEffect(() => {
@@ -44,7 +45,13 @@ export function App() {
   const hasActiveWhatsapp = /^https?:\/\//i.test(whatsappUrl);
 
   return (
-    <div className="min-h-screen bg-[#F3F0EA] text-[#1E293B] overflow-x-clip">
+    <div className="min-h-screen bg-[#0B0D11] text-[#1E293B] overflow-x-clip">
+      <BrandIntro
+        logoPath={logoPath}
+        logoAlt={logoAlt}
+        siteName={content.global.siteName}
+        institutionName={content.global.institutionName}
+      />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#7A0000] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
