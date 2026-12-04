@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T09:26:03.450Z",
+    "generatedAt": "2026-12-04T14:10:06.738Z",
     "source": "excel",
     "warnings": []
   },
@@ -375,9 +375,9 @@
         "groupType": "ECOSYSTEM",
         "roleDescription": "Unit edukasi dan literasi pasar modal di lingkungan Fakultas Syariah dan Hukum.",
         "assetKey": "partner_gibei",
-        "imagePath": "/assets/partners/gibei.svg",
-        "imageAlt": "Slot logo GIBEI FSH UIN Jakarta",
-        "isPlaceholder": true,
+        "imagePath": "/assets/brand/gibei-lockup.webp",
+        "imageAlt": "Logo Galeri Investasi BEI FSH UIN Jakarta",
+        "isPlaceholder": false,
         "verificationNote": "Slot aset logo resmi menyusul",
         "websiteUrl": "",
         "order": 1,
@@ -650,11 +650,11 @@
       "assetKey": "partner_gibei",
       "category": "partners",
       "label": "Logo GIBEI FSH",
-      "filePath": "/assets/partners/gibei.svg",
-      "altText": "Slot logo GIBEI FSH UIN Jakarta",
-      "isPlaceholder": true,
-      "status": "DRAFT",
-      "notes": "Ganti jika logo resmi beresolusi tinggi tersedia."
+      "filePath": "/assets/brand/gibei-lockup.webp",
+      "altText": "Logo Galeri Investasi BEI FSH UIN Jakarta",
+      "isPlaceholder": false,
+      "status": "APPROVED",
+      "notes": "Lockup resmi GIBEI FSH UIN Jakarta."
     },
     "partner_idx": {
       "assetKey": "partner_idx",

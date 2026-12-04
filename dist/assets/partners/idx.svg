@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" fill="none" role="img" aria-label="Placeholder Logo Bursa Efek Indonesia (IDX)">
-  <rect x="1" y="1" width="238" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
-  <circle cx="42" cy="40" r="20" fill="#F8FAFC" stroke="#7A0000" stroke-width="2"/>
-  <path d="M32 45L39 36L45 41L53 32" stroke="#7A0000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="76" y="38" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800" fill="#1E293B">BEI / IDX</text>
-  <text x="76" y="54" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">SLOT LOGO RESMI (PLACEHOLDER)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" fill="none" role="img" aria-label="Bursa Efek Indonesia (IDX)">
+  <circle cx="34" cy="36" r="20" fill="#7A0000"/>
+  <path d="M23 41L31 32L37 37L46 27" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="34" font-family="Manrope, Inter, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.02em" fill="#1E293B">IDX</text>
+  <text x="66" y="50" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#64748B">BURSA EFEK INDONESIA</text>
 </svg>
